@@ -186,6 +186,7 @@ public class NumberTriangle {
       //       as the children of the previous row. Remember the aliasing: the
       //       right child of one node is the left child of the next node over.
 
+
       // read the next line
       line = br.readLine();
     }
